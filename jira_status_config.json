@@ -1,0 +1,612 @@
+{
+  "config": {
+    "jira_url": "https://your-jira-instance.com",
+    "username": "your-username",
+    "password": "your-jira-api-token",
+    "label": "3PLSplit",
+    "jira_dashboard": "labels = 3PLSplit And project = WMOS  ORDER BY cf[10971] ASC, assignee ASC, status DESC",
+    "date": "2026-06-15",
+    "tester_name": "your-name",
+    "footer_info": "",
+    "overall_title": "OB1DTC - Test Summary Report",
+    "show_overall_table": true,
+    "show_callouts_box": true,
+    "show_epic_bugs_table": true,
+    "show_progress_table": true,
+    "show_execution_table": true,
+    "show_dashboard_link": true,
+    "show_open_defects": true,
+    "show_in_progress_defects": true,
+    "show_closed_defects": true,
+    "show_jenkins": false,
+    "show_daily_build": false,
+    "show_testing_progress": true,
+    "show_3pl_timeline": true,
+    "show_3pl_execution": true,
+    "show_3pl_defects": true,
+    "show_3pl_functional": true,
+    "layout_order": [
+      "Phase Summary (Table 1)",
+      "Epic Progress Baseline (Table 4)",
+      "Callouts beige panel (Table 2)",
+      "Jenkins Builds",
+      "Epic Bugs List (Table 3)",
+      "Test Case Stats (Table 5)",
+      "Open Defects",
+      "In Progress Defects",
+      "Closed Defects",
+      "Include JIRA Dashboard link"
+    ],
+    "font_family": "Calibri, Arial, sans-serif",
+    "font_size": "9pt",
+    "color_header_bg": "#1f4e79",
+    "color_header_text": "#ffffff",
+    "color_accent_bg": "#d9eaf7",
+    "color_callout_bg": "#fff2cc",
+    "color_text": "#000000",
+    "mail_greeting": "Hi All,",
+    "mail_intro": "Please find below the test execution summary for OB1 DTC.",
+    "callouts_manual_text": "Updates:\n  [Open]\n  \u2022 None\n\n  [In Progress]\n  \u2022 None\n\n  [Closed]\n  \u2022 None",
+    "story_filter": "labels = 3PLSplit AND type in (Story, Epic) And project = WMOS  ORDER BY cf[10971] ASC, assignee ASC, status DESC",
+    "defect_filter": "https://jira.wsgc.com/issues/?filter=62292&jql=labels%20%3D%203PLSplit%20AND%20type%20in%20(Bug)%20And%20project%20%3D%20WMOS%20%20ORDER%20BY%20cf%5B10971%5D%20ASC%2C%20assignee%20ASC%2C%20status%20DESC",
+    "show_daily_defects": true,
+    "show_bug_jiras_table": true,
+    "callouts_text": "Updates:\nGift wrap orders created are moving to backordered status, awaiting fix from OMS Dev, JIRA CMOOB-3757\n\nJenkins Builds\nEQA1:\nInbound: https://supplychain-qajenkins.wsgc.com/view/WMOS/job/QE-WMOS-AUTOMATION-OB1-Inbound-RegressionJob/1 - 81.1%\nPutaway: https://supplychain-qajenkins.wsgc.com/view/WMOS/job/OB1_putaway/128/allure/ - 25%",
+    "project_format": "OB1 DTC"
+  },
+  "tables": {
+    "4-Wall Completion Status": {
+      "type": "Epic Progress",
+      "columns": [
+        "EPICs",
+        "EPIC JIRA ID",
+        "Plan %",
+        "Actual %",
+        "Planned Date",
+        "Status",
+        "Resource"
+      ],
+      "rows": [
+        [
+          "Inbound & Receiving",
+          "CMOOB-2558",
+          "70%",
+          "47%",
+          "06/05/2026",
+          "Blocked",
+          "Mahesh/Ajay"
+        ],
+        [
+          "Putaway",
+          "CMOOB-3397",
+          "70%",
+          "80%",
+          "06/12/2026",
+          "Blocked",
+          "Santosh/Ajay"
+        ],
+        [
+          "Inventory Control",
+          "CMOOB-2568",
+          "70%",
+          "66%",
+          "06/11/2026",
+          "In QA",
+          "Santosh/Ajay"
+        ],
+        [
+          "Personalization/VAS",
+          "CMOOB-2564",
+          "70%",
+          "33%",
+          "06/12/2026",
+          "Blocked",
+          "Mohan/Mahesh"
+        ],
+        [
+          "MHE",
+          "CMOOB-2567",
+          "70%",
+          "28%",
+          "06/11/2026",
+          "In QA",
+          "Santosh/Ajay"
+        ],
+        [
+          "Packing",
+          "CMOOB-2566",
+          "70%",
+          "20%",
+          "06/24/2026",
+          "Blocked",
+          "Mohan/Madhu"
+        ],
+        [
+          "Picking + Audit Station",
+          "CMOOB-2565",
+          "70%",
+          "41%",
+          "06/15/2026",
+          "Blocked",
+          "Mohan/Madhu"
+        ],
+        [
+          "Putwall",
+          "CMOOB-2570",
+          "70%",
+          "25%",
+          "06/20/2026",
+          "In QA",
+          "Mohan/Madhu"
+        ],
+        [
+          "HVS",
+          "CMOOB-2563",
+          "70%",
+          "33%",
+          "06/18/2026",
+          "Blocked",
+          "Mohan/Madhu"
+        ],
+        [
+          "Replenishment",
+          "CMOOB-2562",
+          "70%",
+          "30%",
+          "06/18/2026",
+          "In QA",
+          "Santosh/ Madhu"
+        ],
+        [
+          "Waving and Allocation",
+          "CMOOB-2560",
+          "70%",
+          "40%",
+          "06/11/2026",
+          "Blocked",
+          "Anvesh/Mahesh/Madhu"
+        ],
+        [
+          "Shipping",
+          "CMOOB-2567",
+          "70%",
+          "27%",
+          "06/12/2026",
+          "In QA",
+          "Mahesh/Madhu"
+        ],
+        [
+          "Warehouse Transfers",
+          "CMOOB-2569",
+          "70%",
+          "78%",
+          "06/11/2026",
+          "In QA",
+          "Mahesh/Ajay"
+        ],
+        [
+          "Data Migration",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Exceptions/SOP",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "Overall completion": {
+      "type": "Overall completion",
+      "columns": [
+        "Phase Name",
+        "Completion %",
+        "Planned Completion Date",
+        "Status"
+      ],
+      "rows": [
+        [
+          "4-Wall Testing",
+          "47%",
+          "18/06/2026",
+          "In QA"
+        ],
+        [
+          "SIT",
+          "15%",
+          "06/26/2026",
+          "In QA"
+        ]
+      ]
+    },
+    "4-Wall - Test Execution Summary": {
+      "type": "Execution Summary",
+      "columns": [
+        "Area",
+        "Total Test Cases",
+        "# of Test Cases Executed",
+        "Test Cases Passed",
+        "Test Cases Failed",
+        "WIP",
+        "Open Defects"
+      ],
+      "rows": [
+        [
+          "Inbound & Receiving",
+          "127",
+          "127",
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "Putaway",
+          "35",
+          "35",
+          "28",
+          "7",
+          "0",
+          "22"
+        ],
+        [
+          "Inventory Control",
+          "109",
+          "109",
+          "105",
+          "4",
+          "0",
+          "1"
+        ],
+        [
+          "Personalization/VAS",
+          "34",
+          "10",
+          "8",
+          "2",
+          "2",
+          "15"
+        ],
+        [
+          "MHE",
+          "25",
+          "7",
+          "7",
+          "2",
+          "0",
+          "3"
+        ],
+        [
+          "Packing",
+          "119",
+          "25",
+          "5",
+          "20",
+          "0",
+          "6"
+        ],
+        [
+          "Picking + Audit Station",
+          "204",
+          "50",
+          "35",
+          "15",
+          "0",
+          "9"
+        ],
+        [
+          "Putwall",
+          "11",
+          "4",
+          "2",
+          "2",
+          "0",
+          "2"
+        ],
+        [
+          "HVS",
+          "17",
+          "5",
+          "1",
+          "2",
+          "2",
+          "7"
+        ],
+        [
+          "Replenishment",
+          "21",
+          "2",
+          "0",
+          "2",
+          "0",
+          "2"
+        ],
+        [
+          "Waving and Allocation",
+          "54",
+          "41",
+          "32",
+          "9",
+          "0",
+          "9"
+        ],
+        [
+          "Shipping",
+          "50",
+          "16",
+          "10",
+          "6",
+          "0",
+          "4"
+        ],
+        [
+          "Warehouse Transfers",
+          "47",
+          "44",
+          "40",
+          "4",
+          "3",
+          "8"
+        ],
+        [
+          "Data Migration",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Exceptions/SOP",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+        ]
+      ]
+    },
+    "3PL Project Timeline": {
+      "type": "3PL Timeline",
+      "columns": [
+        "Track",
+        "Original Start",
+        "Original End",
+        "Revised Start",
+        "Revised End",
+        "Plan %",
+        "Actual %"
+      ],
+      "rows": [
+        [
+          "E2E",
+          "5/1/2026",
+          "6/19/2026",
+          "",
+          "",
+          "70%",
+          "5%"
+        ]
+      ]
+    },
+    "3PL Execution Summary": {
+      "type": "3PL Execution",
+      "columns": [
+        "Track/Project",
+        "Total # of Test Cases",
+        "Test Cases Executed",
+        "Test Cases Passed",
+        "Test Cases Failed",
+        "Test Case WIP",
+        "% Test Cases Executed",
+        "% Test Cases Passed",
+        "Total Defects To-Date *",
+        "% Defect Rate",
+        "Test Cases Blocked",
+        "# App/Dev Defects App setup, Config, Build or Deployment Issues",
+        "% Defects App/Dev",
+        "# Environment (Network, data, connectivity, DB)"
+      ],
+      "rows": [
+        [
+          "E2E for Fidelitone",
+          "7",
+          "1",
+          "0",
+          "0",
+          "1",
+          "14%",
+          "0%",
+          "0",
+          "0%",
+          "0",
+          "0",
+          "0%",
+          "0"
+        ],
+        [
+          "E2E for Diakon",
+          "7",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0%",
+          "0%",
+          "0",
+          "0%",
+          "0",
+          "0",
+          "0%",
+          "0"
+        ],
+        [
+          "E2E for UST",
+          "7",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0%",
+          "0%",
+          "0",
+          "0%",
+          "0",
+          "0",
+          "0%",
+          "0"
+        ]
+      ]
+    },
+    "3PL Defects Summary": {
+      "type": "3PL Defects",
+      "columns": [
+        "# Open Showstopper",
+        "# Open Critical",
+        "# Withdrawn",
+        "# Deferred",
+        "# Working As Designed"
+      ],
+      "rows": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "3PL Functional Progress": {
+      "type": "3PL Progress",
+      "columns": [
+        "Story",
+        "SIT Task",
+        "Type",
+        "Description",
+        "No of Test Cases",
+        "PASS",
+        "FAIL",
+        "WIP",
+        "BLOCKED",
+        "Status",
+        "Defects",
+        "Comments"
+      ],
+      "rows": [
+        [
+          "",
+          "DSF-456",
+          "Test Effort",
+          "[Test Effort] - E2E Test scenarios for 3PL Split Delivery",
+          "7",
+          "0",
+          "0",
+          "0",
+          "0",
+          "InProgress",
+          "NA",
+          "NA"
+        ]
+      ]
+    },
+    "Daily Build Info": {
+      "type": "Daily Build Info",
+      "columns": [
+        "Item",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Environment",
+          "EQA2"
+        ],
+        [
+          "Build Version",
+          ""
+        ],
+        [
+          "Jenkins Build",
+          ""
+        ]
+      ]
+    },
+    "Daily Defects Summary": {
+      "type": "Daily Defects Summary",
+      "columns": [
+        "Status",
+        "Defect ID",
+        "Description",
+        "Remarks"
+      ],
+      "rows": [
+        [
+          "Open",
+          "None",
+          "-",
+          "No defects open today"
+        ],
+        [
+          "In Progress",
+          "None",
+          "-",
+          "No defects in progress today"
+        ],
+        [
+          "Closed",
+          "CMOOB-1646",
+          "EQA1: MA Case 9276053 Unable to modify the LPN from UI after Recieving using Recieve By LPN ",
+          "Blocked by CMOOB-1646"
+        ],
+        [
+          "Closed",
+          "SCNS-37073",
+          "EQA1: Need PIX restart of QA1.B.WMOS.PORECEIPT.CREATE",
+          "Blocked by SCNS-37073"
+        ],
+        [
+          "Closed",
+          "CMOOB-3761",
+          "MA Case 9706609: EQA1: OB2: ASN variance report not having any data (Blank)",
+          "Blocked by CMOOB-3761"
+        ],
+        [
+          "Closed",
+          "CMOOB-3720",
+          "MA Case 9681529 :OB2 EQA1: Warning message not prompting after scanning blind lpn in SKU lvl receiving",
+          "Blocked by CMOOB-3720"
+        ],
+        [
+          "Closed",
+          "CMOOB-3833",
+          "EQA1 - Distribution order Services : Encoutering exception - \"Failed to construct Max Ship mode\"",
+          "Blocked by CMOOB-3833"
+        ]
+      ]
+    }
+  },
+  "jenkins_builds": [
+    {
+      "env": "EQA1",
+      "job": "Inbound",
+      "url": "https://supplychain-qajenkins.wsgc.com/view/WMOS/job/QE-WMOS-AUTOMATION-OB1-Inbound-RegressionJob/1",
+      "pct": "81.1%"
+    },
+    {
+      "env": "EQA1",
+      "job": "Putaway",
+      "url": "https://supplychain-qajenkins.wsgc.com/view/WMOS/job/OB1_putaway/128/allure/",
+      "pct": "25%"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Ignore everything by default
+*
+
+# Allow directories to look for allowed files
+!*/
+
+# Exclude .gitignore itself
+!.gitignore
+!/README.md
+!/ui_preview.png
+
+# Whitelisted files to track
+!/downtime_tracker_utility.py
+!/downtime_tracker_utility.exe
+!/jira_status_config.json
+
+# Exclude local cached files and configurations (sensitive API tokens, cached ticket listings)
+config.txt
+jira_cache.json
+downtime_tracker_utility.spec
+build/
+dist/
+*.log
